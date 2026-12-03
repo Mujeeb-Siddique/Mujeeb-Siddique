@@ -50,7 +50,7 @@ I've built 10+ repos... and that's not counting the private ones. 🤫
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/materialui/materialui-original.svg" alt="MUI" width="48" height="48" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/framermotion/framermotion-original.svg" alt="Framer Motion" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/framer/0055FF" alt="Framer Motion" width="48" height="48" />
 </p>
 
 > ## Backend & Database
