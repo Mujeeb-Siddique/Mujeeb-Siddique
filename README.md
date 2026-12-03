@@ -3,26 +3,34 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ I'm Mujeeb, a full-stack developer based in Pakistan.
 
-I design and build whatever I can imagine.
+I'm **Mujeeb**, a full-stack developer based in Pakistan. 🇵🇰
 
-If an idea pops into my mind, chances are I'll build it and ship it.
+I design and build whatever I can imagine. If an idea pops into my head, chances are I'll build it and ship it. 🚀
 
-My main tech stack is HTML, CSS, MUI, Framer Motion, JavaScript, React, Node.js, Express.js, and MongoDB.
+## 🛠️ Tech Stack
 
-I've got a bunch of pinned projects, but my favorite is Tuneeb.
+**Frontend:** HTML · CSS · JavaScript · React · MUI · Framer Motion
 
-I've built over 10 repos, but privately... it's more than 10 at this point.
+**Backend:** Node.js · Express.js · MongoDB
 
-If you want to see how I do it and get things done, my LinkedIn is available here.
+## ⭐ Featured Work
 
-Fun Facts:
-I am an INTJ
-I love Coffee and Tea
-I am a felinophile
-Death Note is my favorite anime
-Hobbies: anime, video games, gym, books, coding, skating</em></em>
+I've pinned a few projects, but my favorite is **Tuneeb**, a music streaming app. 🎧
+
+I've built 10+ repos... and that's not counting the private ones. 🤫
+
+## 🤝 Connect
+
+Want to see how I work and get things done? Find me on [LinkedIn](YOUR_LINKEDIN_URL).
+
+## ⚡ Fun Facts
+
+- 🧠 I'm an INTJ
+- ☕ I love coffee *and* tea
+- 🐈 I'm a felinophile
+- 📓 My favorite anime is *Death Note*
+- 🎯 Hobbies: anime, video games, gym, books, coding and skating
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
