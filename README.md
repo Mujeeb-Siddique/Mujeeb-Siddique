@@ -8,21 +8,11 @@ I'm **Mujeeb**, a full-stack developer based in Pakistan. 🇵🇰
 
 I design and build whatever I can imagine. If an idea pops into my head, chances are I'll build it and ship it. 🚀
 
-## 🛠️ Tech Stack
-
-**Frontend:** HTML · CSS · JavaScript · React · MUI · Framer Motion
-
-**Backend:** Node.js · Express.js · MongoDB
-
 ## ⭐ Featured Work
 
 I've pinned a few projects, but my favorite is **Tuneeb**, a music streaming app. 🎧
 
 I've built 10+ repos... and that's not counting the private ones. 🤫
-
-## 🤝 Connect
-
-Want to see how I work and get things done? Find me on [LinkedIn](YOUR_LINKEDIN_URL).
 
 ## ⚡ Fun Facts
 
@@ -69,7 +59,13 @@ Want to see how I work and get things done? Find me on [LinkedIn](YOUR_LINKEDIN_
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Mujeeb%20Siddique" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mujeeb-siddique-18782632b" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40"/></a>
+  &nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mujeebsiddiqueofficial@gmail.com&amp;su=Connecting%20with%20Mujeeb%20Siddique" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40"/></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/mujeebsiddiqueofficial/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Instagram.svg" alt="Instagram" width="40" height="40"/></a>
+</p>
 
 <div align="center">
   <!---->
