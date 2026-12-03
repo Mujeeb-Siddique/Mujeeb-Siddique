@@ -8,6 +8,12 @@ I'm **Mujeeb**, a full-stack developer based in Pakistan. 🇵🇰
 
 I design and build whatever I can imagine. If an idea pops into my head, chances are I'll build it and ship it. 🚀
 
+## 💡 What I Do
+
+- 🎨 **Modern UI:** I adapt modern templates and build them into websites for an extra fresh look
+- 🤖 **AI-assisted development:** I use Claude, ChatGPT and other AI tools to ship code faster
+- 🏗️ **System architecture:** I design full system architectures with security in mind
+
 ## ⭐ Featured Work
 
 I've pinned a few projects, but my favorite is **Tuneeb**, a music streaming app. 🎧
