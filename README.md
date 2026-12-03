@@ -3,7 +3,26 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>✏️ I'm Mujeeb, a full-stack developer based in Pakistan.
+
+I design and build whatever I can imagine.
+
+If an idea pops into my mind, chances are I'll build it and ship it.
+
+My main tech stack is HTML, CSS, MUI, Framer Motion, JavaScript, React, Node.js, Express.js, and MongoDB.
+
+I've got a bunch of pinned projects, but my favorite is Tuneeb.
+
+I've built over 10 repos, but privately... it's more than 10 at this point.
+
+If you want to see how I do it and get things done, my LinkedIn is available here.
+
+Fun Facts:
+I am an INTJ
+I love Coffee and Tea
+I am a felinophile
+Death Note is my favorite anime
+Hobbies: anime, video games, gym, books, coding, skating</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
